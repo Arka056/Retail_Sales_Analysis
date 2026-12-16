@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: retail
+    database: RETAIL_RAW
+    schema: LANDING
+
+    tables:
+      - name: raw_sales
+      - name: raw_orders
+      - name: raw_customers
+      - name: raw_products
+      - name: raw_geography
+      - name: raw_cities
+      - name: raw_states
+      - name: raw_regions
+      - name: raw_countries
+      - name: raw_segments
+      - name: raw_categories
+      - name: raw_subcategories
+      - name: raw_ship_modes
