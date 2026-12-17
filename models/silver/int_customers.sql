@@ -13,7 +13,7 @@ customers as(
 select 
   c.customer_id,
   c.source_customer_id,
-  upper(trim(c.customer_name)) as customer_name
+  upper(trim(c.customer_name)) as customer_name,
   s.segment
 from customers c
-join {{ ref('stg__raw_segments') }} s on c.segment_id = s.segment_id;
+join {{ ref('stg__raw_segments') }} s on c.segment_id = s.segment_id
