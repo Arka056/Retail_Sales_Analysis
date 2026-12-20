@@ -11,4 +11,4 @@ select
       s.profit,
       s.profit_margin_pct
 from {{ ref('int_sales') }} s
-join {{ ref('dim_orders') }} o on s.order_id=o.order_id
+join {{ ref('dim_orders') }} o on s.order_id = o.order_id

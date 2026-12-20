@@ -26,6 +26,7 @@ with incoming as(
 
 select 
      *,
-     round(profit / nullif(sales, 0) * 100, 2)
+     {{ calculate_profit_margin('profit', 'sales') }}
+     --round(profit / nullif(sales, 0) * 100, 2)
      as profit_margin_pct
 from deduplicated
