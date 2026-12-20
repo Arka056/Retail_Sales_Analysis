@@ -8,4 +8,4 @@ select
 from {{ ref('fct_sales') }} f
 join {{ ref('dim_products') }} p
 on f.product_id = p.product_id
-group by p.category, p.sub_category;
+group by p.category, p.sub_category

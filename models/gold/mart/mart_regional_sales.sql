@@ -7,4 +7,4 @@ select
 from {{ ref('fct_sales') }} f 
 join {{ ref('dim_geography') }} g
 on f.geography_id = g.geography_id
-group by g.region;
+group by g.region
