@@ -1,7 +1,7 @@
 select
      p.product_id, 
      p.source_product_id,
-     trim(p.product_name) as product_name,
+     {{ standardize_text('p.product_name') }} as product_name,
      s.sub_category,
      c.category
 from {{ ref('stg__raw_products') }} p
