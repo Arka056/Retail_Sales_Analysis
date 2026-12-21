@@ -23,6 +23,10 @@ monthly = load_data("monthly.csv")
 regional = load_data("regional.csv")
 products = load_data("products.csv")
 
+monthly.rename(
+    columns={"sales_month": "month"},
+    inplace=True
+)
 monthly["month"] = pd.to_datetime(monthly["month"])
 monthly = monthly.sort_values("month")
 
